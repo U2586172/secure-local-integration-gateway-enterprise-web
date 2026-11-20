@@ -1,0 +1,4 @@
+config.json
+*.pem
+gateway
+gateway.exe

@@ -1,0 +1,13 @@
+# Built binaries
+*.exe
+dist/
+
+# Keys and local configuration (created on each machine)
+*.pem
+*.key
+enterprise-app/config.php
+local-gateway/config.json
+testing/harness.json
+
+# Not part of this repository
+testing/

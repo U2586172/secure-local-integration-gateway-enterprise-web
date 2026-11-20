@@ -1,0 +1,17 @@
+{
+  "listen_addr": "127.0.0.1:47321",
+  "tls_cert_file": "cert.pem",
+  "tls_key_file": "key.pem",
+  "allowed_origins": ["https://enterprise.local:8443"],
+  "allowed_hosts": ["localhost:47321", "127.0.0.1:47321"],
+  "token_public_key_file": "token_public.pem",
+  "token_issuer": "https://enterprise.local:8443",
+  "token_audience": "local-gateway",
+  "clock_skew_seconds": 30,
+  "enterprise_validate_url": "https://enterprise.local:8443/api/gateway/validate.php",
+  "enterprise_report_url": "https://enterprise.local:8443/api/gateway/report.php",
+  "enterprise_ca_file": "",
+  "enterprise_timeout_seconds": 5,
+  "approved_printers": ["Gateway Test Printer"],
+  "max_request_bytes": 10485760
+}
