@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Secure Local Integration Gateway for Enterprise Web Applications
 
 Proof of concept for the MSc Computing individual project at the University of Huddersfield.
@@ -32,3 +33,7 @@ Each folder has its own README with set-up and build instructions.
 
 - Signing keys, local configuration files and built binaries are not included. They are created on each machine during installation.
 - All testing used synthetic invoices and test terminal details only.
+=======
+# secure-local-integration-gateway-enterprise-web
+MSc Computing dissertation prototype: PHP enterprise web app and Go local integration gateway
+>>>>>>> 0d5899f1b3b0c30bf66ee6a017a6793acbd36ab2
